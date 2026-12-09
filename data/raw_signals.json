@@ -1,72 +1,72 @@
 [
   {
     "id": 1,
-    "title": "Jev is probably Qwen3.5-35B-A3B",
-    "url": "https://modaic.dev/blog/latency-doesnt-lie",
-    "source": "modaic.dev",
-    "crawled_at": "2026-11-26T00:31:07.911400+00:00"
+    "title": "Africa: All of Africa Today - December 9, 2026",
+    "url": "https://allafrica.com/stories/202612090170.html",
+    "source": "allAfrica",
+    "crawled_at": "2026-12-09T08:31:35.704895+00:00"
   },
   {
     "id": 2,
-    "title": "1Password Security Incident",
-    "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
-    "source": "1password.com",
-    "crawled_at": "2026-11-26T00:31:07.923174+00:00"
+    "title": "Kenya: Govt to Appeal Ruling Declaring $2.5 Billion U.S. Health Deal Unconstitutional",
+    "url": "https://allafrica.com/stories/202612090087.html",
+    "source": "Capital FM",
+    "crawled_at": "2026-12-09T08:31:35.722450+00:00"
   },
   {
     "id": 3,
-    "title": "Much shorter version of GRH Lean verification from Anthropic",
-    "url": "https://github.com/lsernau/grh-lean",
-    "source": "github.com/lsernau",
-    "crawled_at": "2026-11-26T00:31:07.934915+00:00"
+    "title": "Ethiopia: Athlete Frehiwot Gesese Killed, Husband Named as Suspect",
+    "url": "https://allafrica.com/stories/202612080333.html",
+    "source": "DW",
+    "crawled_at": "2026-12-09T08:31:35.743479+00:00"
   },
   {
     "id": 4,
-    "title": "The New York Times tells photographers not to use the latest Photoshop",
-    "url": "https://www.dpreview.com/news/new-york-times-adobe-photoshop-2027-restriction-ai/",
-    "source": "dpreview.com",
-    "crawled_at": "2026-11-26T00:31:07.943917+00:00"
+    "title": "Somalia: Fighting Continues in Baidoa for Third Day As Rival Forces Dispute Control",
+    "url": "https://allafrica.com/stories/202612080271.html",
+    "source": "Shabelle",
+    "crawled_at": "2026-12-09T08:31:35.763505+00:00"
   },
   {
     "id": 5,
-    "title": "GPT-6.2 Astra is the first model to beat Googlers' code golf records",
-    "url": "https://bjin.github.io/go-codegolf-benchmark/#leaderboard",
-    "source": "bjin.github.io",
-    "crawled_at": "2026-11-26T00:31:07.953262+00:00"
+    "title": "Mauritius: Q & A with Afrobarometer's Joseph Asunka - #USAfricaBizSummit2026",
+    "url": "https://allafrica.com/stories/202612080607.html",
+    "source": "L'Express",
+    "crawled_at": "2026-12-09T08:31:35.776268+00:00"
   },
   {
     "id": 6,
-    "title": "Slow Ubuntu security response times",
-    "url": "https://www.openwall.com/lists/oss-security/2026/11/25/9",
-    "source": "openwall.com",
-    "crawled_at": "2026-11-26T00:31:07.964771+00:00"
+    "title": "Rwanda: Two Journalists Convicted in Rwanda",
+    "url": "https://allafrica.com/stories/202612090124.html",
+    "source": "HRW",
+    "crawled_at": "2026-12-09T08:31:35.791983+00:00"
   },
   {
     "id": 7,
-    "title": "A few questions for the guy who went snorkeling in a Home Depot retention pond",
-    "url": "https://www.vox.com/down-to-earth/511999/home-depot-retention-pond-snorkel-joseph-ricketts",
-    "source": "vox.com",
-    "crawled_at": "2026-11-26T00:31:07.980864+00:00"
+    "title": "Kenya: Koome Warns Against Criminalizing Poverty As She Pushes for Sweeping Justice Reforms",
+    "url": "https://allafrica.com/stories/202612080310.html",
+    "source": "Capital FM",
+    "crawled_at": "2026-12-09T08:31:35.804443+00:00"
   },
   {
     "id": 8,
-    "title": "Nfs2root: A 12-year-old pre-auth remote root in the Linux kernel's NFS server",
-    "url": "https://opensec.in/blog/nfs2root-cve-2026-99362",
-    "source": "opensec.in",
-    "crawled_at": "2026-11-26T00:31:07.989364+00:00"
+    "title": "Kenya: Court - Buyers of Illegally Acquired Land Not Entitled to Compensation",
+    "url": "https://allafrica.com/stories/202612080207.html",
+    "source": "Capital FM",
+    "crawled_at": "2026-12-09T08:31:35.815262+00:00"
   },
   {
     "id": 9,
-    "title": "SSH is a GUI framework",
-    "url": "https://zydra.sh/articles/ssh-is-a-gui-framework/",
-    "source": "zydra.sh",
-    "crawled_at": "2026-11-26T00:31:07.998001+00:00"
+    "title": "Kenya: UN Delegation Reviews Kenya's Counter-Terrorism Measures",
+    "url": "https://allafrica.com/stories/202612080187.html",
+    "source": "Capital FM",
+    "crawled_at": "2026-12-09T08:31:35.828841+00:00"
   },
   {
     "id": 10,
-    "title": "Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening",
-    "url": "https://scottaaronson.blog/?p=10379",
-    "source": "scottaaronson.blog",
-    "crawled_at": "2026-11-26T00:31:08.005517+00:00"
+    "title": "Kenya: Government Spends Sh72 of Every Sh100 Collected On Debt Repayment",
+    "url": "https://allafrica.com/stories/202612090210.html",
+    "source": "Capital FM",
+    "crawled_at": "2026-12-09T08:31:35.837803+00:00"
   }
 ]
